@@ -8,9 +8,9 @@ Repositório acadêmico com as atividades, projetos e materiais desenvolvidos na
 
 | Pasta | Conteúdo |
 |---|---|
-| `01-aulas/` | Aula 02 (Versionamento), Aula 03 (Fundamentos do HTML) e Aula 05 (PageRank e SEO) |
-| `02-atividades/` | Atividade Sabor & Café e Atividade 08 (JavaScript) |
-| `04-projeto-final/` | Trabalho final (PDF) e apresentação da Açoriana Conveniência |
+| `01.aulas/` | Aula 02 (Versionamento), Aula 03 (Fundamentos do HTML), Aula 05 (PageRank e SEO), Aula 06 (CSS - Seletores, Cores, Tipografia) e Aula 08 (Javascript) |
+| `02.atividades/` | Atividade Sabor & Café e Atividade 08 (JavaScript) |
+| `03.projeto-final/` | Trabalho final (PDF) e apresentação da Açoriana Conveniência |
 
 ## Projetos e códigos-fonte
 
